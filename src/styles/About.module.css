@@ -1,0 +1,57 @@
+.lead {
+  color: rgba(0, 0, 0, 0.7);
+  margin-top: 0.5rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.mvGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 14px;
+  border: 1px solid rgba(0,0,0,0.04);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(16, 24, 40, 0.08);
+}
+
+.card h2 {
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.value {
+  background: white;
+  padding: 1.25rem;
+  border-radius: 14px;
+  border: 1px solid rgba(0,0,0,0.04);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition);
+}
+
+.value:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(16, 24, 40, 0.06);
+}
+
+.value h3 {
+  color: var(--color-accent);
+  margin-bottom: 0.5rem;
+}

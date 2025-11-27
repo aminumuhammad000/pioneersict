@@ -1,0 +1,18 @@
+:root {
+  --primary: #2773a1;
+  --accent:  #d74936;
+  --dark:    #6d6b6c;
+  --light:   #dbd9d8;
+  --white:   #ffffff;
+
+  --font-main: 'Inter', 'Segoe UI', Arial, sans-serif;
+
+  --radius: 1rem;
+  --shadow: 0 4px 16px rgba(39, 115, 161, 0.08);
+  --transition: 0.2s cubic-bezier(.4,0,.2,1);
+
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+}

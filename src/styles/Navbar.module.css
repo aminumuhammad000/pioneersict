@@ -1,0 +1,26 @@
+.header{
+  position:sticky;top:0;z-index:60;background:var(--bg);
+  border-bottom:1px solid rgba(0,0,0,0.04);
+}
+.container{
+  max-width:var(--max-width);margin:0 auto;padding:.75rem var(--container-pad);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.brand{display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.logoText{font-weight:800;color:var(--color-primary);font-size:1.05rem}
+.tag{font-size:.8rem;color:rgba(0,0,0,0.55)}
+.nav{display:flex;align-items:center;gap:.8rem}
+.link{
+  text-decoration:none;color:var(--color-dark);padding:.45rem .6rem;border-radius:10px;font-weight:600;
+  transition:color var(--transition), background-color var(--transition);
+}
+.link:hover{color:var(--color-primary);background:rgba(39,115,161,0.04)}
+.active{color:var(--color-primary)}
+.cta{
+  margin-left:.6rem;padding:.5rem .9rem;border-radius:12px;background:var(--color-primary);
+  color:white;font-weight:800;text-decoration:none;box-shadow:var(--shadow-card);
+}
+@media (max-width:720px){
+  .nav{gap:.5rem}
+  .tag{display:none}
+}

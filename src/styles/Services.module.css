@@ -1,0 +1,53 @@
+.lead {
+  color: rgba(0, 0, 0, 0.7);
+  margin-top: 0.4rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.filterBar {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem var(--container-pad);
+  background: #fafafa;
+  border-top: 1px solid rgba(0, 0, 0, 0.04);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.search {
+  flex: 1;
+  max-width: 340px;
+  padding: 0.7rem;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  font-size: 1rem;
+  outline: none;
+}
+
+.search:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 6px 20px rgba(39, 115, 161, 0.08);
+}
+
+.select {
+  padding: 0.7rem;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  font-size: 1rem;
+  background: white;
+  outline: none;
+}
+
+.select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 6px 20px rgba(39, 115, 161, 0.08);
+}
+
+.grid {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}

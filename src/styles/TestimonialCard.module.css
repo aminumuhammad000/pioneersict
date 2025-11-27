@@ -1,0 +1,42 @@
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+  transition: transform var(--transition), box-shadow var(--transition);
+  margin: 20px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 34px rgba(16, 24, 40, 0.08);
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  object-fit: cover;
+}
+
+.message {
+  font-style: italic;
+  color: rgba(0, 0, 0, 0.75);
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.meta h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.meta span {
+  font-size: 0.9rem;
+  color: rgba(0, 0, 0, 0.55);
+}

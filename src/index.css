@@ -1,0 +1,36 @@
+@import '../styles/variables.module.css';
+
+.button {
+  font: inherit;
+  padding: 0.75em 2em;
+  border-radius: var(--radius);
+  border: none;
+  background: var(--primary);
+  color: var(--white);
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: background var(--transition), box-shadow var(--transition), transform var(--transition);
+  outline: none;
+  margin: var(--space-xs);
+  display: inline-block;
+}
+
+.button:hover, .button:focus {
+  background: var(--accent);
+  box-shadow: 0 8px 24px rgba(215, 73, 54, 0.12);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.button.secondary {
+  background: var(--white);
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  box-shadow: none;
+}
+
+.button.secondary:hover, .button.secondary:focus {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--light);
+}
